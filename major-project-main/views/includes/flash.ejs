@@ -1,0 +1,13 @@
+<% if (locals.successMsg && locals.successMsg.length) { %>
+<div style="text-align: center;" class="alert alert-success alert-dismissible fade show" role="alert">
+    <%= locals.successMsg %>
+    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+</div>
+<% } %>
+
+<% if (locals.Error && locals.Error.length) { %>
+<div style="text-align: center;" class="alert alert-danger alert-dismissible fade show" role="alert">
+    <%= locals.Error %>
+    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+</div>
+<% } %>

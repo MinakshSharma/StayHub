@@ -1,0 +1,117 @@
+# 🏨 StayHub
+
+StayHub is a full-stack **Hotel Listing & Management Platform** built using **Node.js, Express.js, MongoDB Atlas, Express.js, EJS, Passport.js, and Cloudinary**. It enables hotel owners to create and manage hotel listings while allowing visitors to browse properties and share reviews.
+
+## 🌐 Live Demo
+
+(Add your deployed website link here)
+
+## 📂 GitHub Repository
+
+(Add your GitHub repository link here)
+
+---
+
+## ✨ Features
+
+* 🏨 Browse hotel listings
+* 📝 Hotel owners can add new hotel listings
+* 🖼️ Upload hotel images using Cloudinary
+* ✏️ Edit and delete your own hotel listings
+* 👤 Secure user registration and login
+* 🔒 Authentication and authorization using Passport.js
+* ⭐ Users can add and manage reviews
+* 📱 Responsive interface built with Bootstrap
+* ☁️ Cloud-based image storage with Cloudinary
+* 💾 MongoDB Atlas database integration
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* HTML5
+* CSS3
+* Bootstrap 5
+* JavaScript
+* EJS
+
+### Backend
+
+* Node.js
+* Express.js
+* MongoDB Atlas
+* Mongoose
+* Passport.js
+* Express Session
+* Connect Flash
+* Multer
+* Cloudinary
+* Joi Validation
+
+---
+
+## 🚀 Installation
+
+```bash
+npm install
+npm start
+```
+
+Visit:
+
+```
+http://localhost:8080
+```
+
+---
+
+## 📁 Project Structure
+
+```
+StayHub
+│── controller/
+│── models/
+│── routes/
+│── views/
+│── public/
+│── utilities/
+│── app.js
+│── package.json
+```
+
+---
+
+## 🎯 Future Improvements
+
+* 📅 Hotel reservation and booking system
+* 💳 Payment gateway integration
+* 🔍 Search and advanced filtering
+* 📍 Google Maps location support
+* ❤️ Wishlist/Favorites
+* 📧 Email notifications
+* 🛏️ Room availability management
+* 📊 Hotel owner dashboard and analytics
+
+---
+
+## 👨‍💻 Author
+
+**Minaksh Sharma**
+
+B.Tech, IIT Ropar
+
+GitHub: https://github.com/MinakshSharma
+
+---
+
+## 🙏 Acknowledgements
+
+* MongoDB Atlas
+* Cloudinary
+* Passport.js
+* Express.js
+* Bootstrap
+* EJS
+* Render / Vercel
